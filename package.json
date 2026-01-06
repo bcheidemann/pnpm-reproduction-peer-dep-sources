@@ -1,0 +1,19 @@
+{
+  "name": "pnpm-reproduction-peer-dep-sources",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.27.0",
+  "devDependencies": {
+    "@std/html": "jsr:^1.0.5"
+  },
+  "peerDependencies": {
+    "@std/html": "jsr:^1.0.5"
+  }
+}

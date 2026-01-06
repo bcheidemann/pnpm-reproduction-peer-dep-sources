@@ -1,0 +1,22 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    devDependencies:
+      '@std/html':
+        specifier: jsr:^1.0.5
+        version: '@jsr/std__html@1.0.5'
+
+packages:
+
+  '@jsr/std__html@1.0.5':
+    resolution: {integrity: sha512-8ypLaw6ORY7jisEvsXOS/D631/pMCX78mV7fyromfzJXxqb35OUNCBC2E4Ca0goKQJW8I2XhEgoFu0ZXaIiGvA==, tarball: https://npm.jsr.io/~/11/@jsr/std__html/1.0.5.tgz}
+
+snapshots:
+
+  '@jsr/std__html@1.0.5': {}
